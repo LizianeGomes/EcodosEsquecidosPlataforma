@@ -282,6 +282,26 @@ public class PlayerMovement : MonoBehaviour
 
         foreach (Collider2D c in atingidos)
         {
+            EnemyGosma gosma = c.GetComponentInParent<EnemyGosma>();
+
+            if (gosma != null)
+            {
+                gosma.MorrerPelaEspada();
+                continue;
+            }
+            MiniInimigo2 miniInimigo2 = c.GetComponentInParent<MiniInimigo2>();
+
+            if (miniInimigo2 != null)
+            {
+                miniInimigo2.MorrerPelaEspada();
+                continue;
+            }
+            InimigoController inimigo = c.GetComponentInParent<InimigoController>();
+
+            if (inimigo != null)
+            {
+                inimigo.MorrerEspada();
+            }
             Debug.Log("Alvo atingido: " + c.name);
 
             // Verifica se o alvo é a vilã do canhão.

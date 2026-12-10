@@ -289,6 +289,10 @@ public class MiniInimigo2 : MonoBehaviour
             Destroy(gameObject);
         }
     }
+    public void MorrerPelaEspada()
+    {
+        Morrer();
+    }
 
     private IEnumerator DestruirDepoisDaMorte()
     {

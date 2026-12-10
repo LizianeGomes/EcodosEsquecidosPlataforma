@@ -78,4 +78,8 @@ public class InimigoController : MonoBehaviour
                 player.PerderVidaDireto();
         }
     }
+    public void MorrerEspada()
+    {
+        MorrerPisado();
+    }
 }

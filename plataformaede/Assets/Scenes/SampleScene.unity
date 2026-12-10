@@ -11082,7 +11082,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: para matar mini inimigos, pule em cima deles
+  m_text: para matar mini inimigos, pule em cima deles, ou aperte na tecla z para
+    atacar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 433667bae64c76b4298d38aea140b23d, type: 2}
   m_sharedMaterial: {fileID: 3414334478140397189, guid: 433667bae64c76b4298d38aea140b23d, type: 2}

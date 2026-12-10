@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3601894052675314438}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: CheckChao
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47,7 +47,7 @@ GameObject:
   - component: {fileID: 5792654169960334602}
   - component: {fileID: 1863094876914794912}
   - component: {fileID: 3231218766374312796}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Mini Inimigo (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -317,7 +317,7 @@ GameObject:
   - component: {fileID: 4860656521083547027}
   - component: {fileID: 7803264463741078569}
   - component: {fileID: 6237011664242805799}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PontoCabeca
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -407,7 +407,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6249849223156111877}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: CheckParede
   m_TagString: Untagged
   m_Icon: {fileID: 0}

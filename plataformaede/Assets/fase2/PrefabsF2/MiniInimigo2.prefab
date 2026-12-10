@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 7991351072186323525}
   - component: {fileID: 1416965362640241709}
   - component: {fileID: 3661469849064293128}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiniInimigo2
   m_TagString: Untagged
   m_Icon: {fileID: 0}

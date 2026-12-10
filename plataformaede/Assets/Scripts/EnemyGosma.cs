@@ -176,6 +176,10 @@ public class EnemyGosma : MonoBehaviour
             Destroy(gameObject, 1f);
         }
     }
+    public void MorrerPelaEspada()
+    {
+        Morrer();
+    }
 
     private void OnDrawGizmosSelected()
     {

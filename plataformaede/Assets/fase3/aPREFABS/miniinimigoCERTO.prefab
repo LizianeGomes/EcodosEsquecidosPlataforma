@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8307255115791564725}
   - component: {fileID: 2256521704021429450}
   - component: {fileID: 665706889248557358}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: cabeca
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106,7 +106,7 @@ GameObject:
   - component: {fileID: 7820378838346098864}
   - component: {fileID: 7901026627088645263}
   - component: {fileID: 5501729001213115443}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: miniinimigoCERTO
   m_TagString: Untagged
   m_Icon: {fileID: 0}
